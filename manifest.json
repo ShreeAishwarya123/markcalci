@@ -1,0 +1,11 @@
+{
+  "name": "Student Marks Analyzer",
+  "short_name": "Marks Analyzer",
+  "description": "Track and analyze student marks with beautiful neon UI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00f0ff",
+  "orientation": "portrait-primary"
+}
+
